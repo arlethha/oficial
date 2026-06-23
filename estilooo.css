@@ -1,0 +1,337 @@
+*{
+box-sizing:border-box;
+}
+body{
+font-size:16px;
+font-family: 'Segoe UI', Arial, helvetica, sans-serif;
+line-height: 1.4em; 
+background-color: #fcf8ff; /* Fondo general lila/blanco extremadamente claro */
+color: #4a3e56; /* Texto morado oscuro para que sea perfectamente legible */
+}
+
+.contenedor{
+    width: 980px;
+    margin: 0 auto;
+}
+
+.encabezado{ 
+background: #ffffff; /* Fondo blanco limpio */
+overflow: hidden;
+border-bottom: 3px solid #ffd3ec; /* Línea suave rosa pastel */
+box-shadow: 0 2px 10px rgba(224, 180, 210, 0.15);
+}
+.logo{
+    float: left;
+   position: relative;
+    top: 15px; 
+}
+.encabezado nav{ 
+float: right; 
+}
+.encabezado nav ul{ 
+margin: 0;
+padding: 0;
+list-style: none;
+}
+.encabezado nav ul li{ 
+display: inline-block;
+margin-right: -4px;
+}
+.encabezado nav ul li a{ 
+display: block;
+color: #b388eb; /* Enlaces en Morado Lila Claro */
+padding: 28px;
+border-left: 1px solid #f5f0fa;
+text-decoration: none;
+font-weight: bold;
+transition: all 0.3s ease;
+}
+/*cambio de color*/
+.encabezado nav ul li a:hover{ 
+background: #fff0f9; /* Fondo rosa pálido al pasar el mouse */
+color: #ff85a1; /* Texto cambia a rosa más vivo */
+}
+/*------------------------------------
+PRESENTACION
+-------------------------------------*/ 
+.presentacion{
+  background: radial-gradient(280px at 25% 10%, #ffffff, #fff2f9); /* Degradado pastel muy iluminado */
+  overflow: hidden;
+  border-bottom: 3px solid #ffd3ec; 
+}  
+.introduccion-presentacion{
+    float: left;
+}
+.introduccion-presentacion h1{
+    color: #5c4b69; /* Morado elegante */
+    font-size: 2.625em;  
+    text-shadow: 1px 1px 0px #ffffff;
+    text-align: center;
+    margin-top: 70px;
+    margin-bottom: 40px;
+    margin-left: 20px;
+   line-height: 1.2em; 
+} 
+.introduccion-presentacion h1 span{
+    color: #ff85a1; /* Subtítulo en un hermoso Rosa Pastel */
+    font-size: 0.45em; 
+    display: block;
+    margin-top: 8px;
+    font-weight: 600;
+}
+/*------------aprender------------mas*/
+a.aprender-mas{
+    font-size: 2.1875em;
+    border: 1px solid #ffd3ec;
+    padding: 20px 40px;
+    display: block;
+    text-align: center;
+    margin: 10px 40px;
+    color: #ffffff;
+    text-decoration: none;
+    text-shadow: 1px 1px 2px rgba(150, 80, 120, 0.3);
+    border-radius: 25px; /* Bordes suaves y redondeados */
+    background: linear-gradient(to top, #b388eb, #ff9ebb); /* Hermoso degradado lila a rosa pastel */
+    box-shadow: 0 6px 0 0 #9c72d4,
+                0 4px 15px rgba(243, 170, 210, 0.4);
+    transition: all 0.2s;
+} 
+a.aprender-mas:hover{
+    background: linear-gradient(to top, #ff9ebb, #b388eb);
+    box-shadow: 0 4px 0 0 #9c72d4;
+    transform: translateY(2px);
+}
+.presentacion img{
+    float: right;
+    position: relative;
+    top: 30px;
+}
+/*****************************************************************
+/*------------Acceso-rapido------------*/
+.acceso-rapido{
+    background: #ffffff;
+    overflow: hidden;
+    border-bottom: 3px solid #ffd3ec;
+}
+.acceso-rapido h2 {
+    color: #b388eb; /* Título Lila */
+    font-size: 1.87em;
+    text-align: center;
+    border-bottom: 2px solid #fff0f9;
+    padding-bottom: 16px;
+}
+.acceso-rapido figure{
+    display: inline-block;
+    text-align: center;
+    width: 25%;
+    margin: 0 -4px 0 0;
+    padding: 0px;
+}
+.acceso-rapido h3{
+   font-size: 1.1875em;
+    margin-top: 9px;
+    margin-bottom: 20px; 
+}
+.acceso-rapido h3 a{
+    color: #6a5874;
+    font-weight: 600;
+}
+.acceso-rapido h3 a:hover{
+    color: #ff85a1;
+    text-decoration: none;
+}
+/*---------bloque contenido----------*/
+.bloque-contenido{
+    overflow: hidden; 
+    margin-top: 30px; 
+}
+.bloque-contenido .contenedor{  
+    display: table;  
+}
+.articulos { 
+    background: #ffffff; /* Fondos blancos limpios para lectura agradable */
+    width: 65%; 
+  display: table-cell;  
+  padding: 25px 30px 25px 25px; 
+  border-radius: 16px 0 0 16px;
+  box-shadow: -2px 4px 12px rgba(224, 180, 210, 0.1);
+}
+.articulos article{  
+    margin-bottom: 40px; 
+}
+.articulos h2{  
+    color: #ff85a1; /* Título en Rosa */
+    font-size: 1.625em;
+    border-bottom: 2px solid #ffd3ec; 
+    padding-bottom: 25px;
+}
+.articulos img{  
+    float: left;
+    margin-right: 20px;
+    position: relative; 
+    top: 5px;   
+    border-radius: 12px; /* Esquinas de imágenes redondeadas */
+}
+.articulos article h1{  
+    font-size: 1.4em;  
+    margin: 8px 0 8px 0;  
+}
+.articulos article h1 a{  
+    color: #b388eb; /* Títulos de post en Lila Claro */
+    text-decoration: none;
+}
+.articulos article h1 a:hover{  
+    color: #ff85a1;
+    text-decoration: underline;
+}
+.articulos article p{  
+    margin: 0;
+    text-align: justify;
+    font-size: 0.95em; 
+    color: #6c5d77; /* Color de lectura suave */
+}
+.complementary, .complementario{    
+    background: #fdf6fa; /* Lateral ligeramente rosado pastel */
+    width: 35%; 
+    display: table-cell; 
+    padding: 25px; 
+    border-radius: 0 16px 16px 0;
+    box-shadow: 2px 4px 12px rgba(224, 180, 210, 0.1);
+}
+.complementario h2{   
+    font-size: 1.625em;   
+    color: #b388eb;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #ffd3ec;
+    padding-bottom: 10px;
+}
+.complementario ul{   
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.complementario ul li{ 
+    padding-left: 10px;
+    margin-bottom: 14px;
+}
+.complementario ul li a{ 
+    color: #6c5d77;
+    text-decoration: none;
+    font-weight: 500;
+}
+.complementario ul li a:hover{ 
+    color: #ff85a1; 
+    text-decoration: underline; 
+}
+/***********************************************************************/
+/************** suscripcion */
+.suscripcion{  
+    overflow: hidden;
+    background: #ffffff;   
+    margin-top: 30px;  
+    padding: 30px;
+    border-top: 3px solid #ffd3ec;
+    border-radius: 16px;
+    box-shadow: 0 4px 15px rgba(224, 180, 210, 0.12);
+}
+.suscripcion h2{ 
+    float: left;
+    font-size: 1.625em; 
+    color: #b388eb; 
+    font-weight: 600;
+}
+.suscripcion form{  
+    float: right;
+    position: relative; 
+    top: 10px;   
+}
+.suscripcion form input{   
+    border: 2px solid #ffd3ec; 
+    padding: 12px;
+    background: #fdfbff;
+    color: #5c4b69;
+    border-radius: 20px; 
+    margin-right: 8px;
+    outline: none;
+    font-size: 14px;
+}
+.suscripcion form input:focus {
+    border-color: #b388eb;
+}
+.suscripcion form input[type="submit"]{ 
+    border: none;
+    padding: 12px 25px;
+    background: linear-gradient(to right, #ff85a1, #ff9ebb);
+    color: #ffffff;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 20px;
+    box-shadow: 0 3px 8px rgba(255, 133, 161, 0.3);
+    transition: all 0.2s;
+}
+.suscripcion form input[type="submit"]:hover{ 
+    transform: scale(1.03);
+    box-shadow: 0 4px 12px rgba(255, 133, 161, 0.5);
+}
+/***********pie de pagina**************/
+.piedepagina{   
+    background: #ffffff;
+    padding: 35px 0; 
+    margin-top: 30px;
+    border-top: 1px solid #f2e9f3;
+}
+.piedepagina .contenedor{   
+    display: table;
+    width: 980px;
+}
+.piedepagina small{  
+    display: table-cell;
+    color: #9c8da5;  
+    vertical-align: middle;
+}
+.piedepagina nav{ 
+    display: table-cell;
+    text-align: right; 
+    vertical-align: middle;
+}
+.piedepagina nav ul{ 
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.piedepagina nav ul li{ 
+    display: inline-block;
+    padding-left: 20px;  
+}
+.piedepagina nav ul li a{ 
+    color: #b388eb; 
+    text-decoration: none;
+    font-weight: 500;
+}
+.piedepagina nav ul li a:hover{ 
+    color: #ff85a1;
+    text-decoration: underline;
+}
+/*************Redes sociales***************/
+.social{
+    position: fixed;
+    top: 30%;
+    right: 0;
+    z-index: 999;
+}
+.social a{
+    display: block;
+    margin-bottom: 6px;
+    opacity: 0.85;
+    transition: opacity 0.2s;
+}
+.social a:hover{
+    opacity: 1;
+}
+.social img{
+    border-radius: 50%;
+    display: block;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
